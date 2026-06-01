@@ -1,0 +1,3 @@
+[submodule "triangle"]
+	path = triangle
+	url = git@github.com:LotusStrayedNorth/triangle_arrow_graph_permutations.git
